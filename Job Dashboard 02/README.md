@@ -3,7 +3,7 @@
 
 This interactive Power BI dashboard presents a comprehensive analysis of job market data, focusing on job demand, required skills, and salary trends across different roles in the data and tech industries.
 
-![Job Dashboard](/images/POwer%20BI%20JObs%202.PNG)
+![Job Dashboard](/images/Image%2003.PNG)
 
 ---
 

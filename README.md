@@ -9,7 +9,7 @@ This repository contains two interactive Power BI dashboards created to analyze 
 This is a dynamic **Jobs Analysis Dashboard** built using **Power BI**, offering deep insights into job trends, salary structures, platforms, and work types in the tech industry. The project leverages real-world job data to help recruiters, job seekers, and analysts understand the current employment landscape.
 
 ### Dashboard 
-![Dashboard Page 1](/images/Power%20BI%20DB%201.PNG)
+![Dashboard Page 1](/images/Image%2001.PNG)
 
 
 
@@ -33,7 +33,7 @@ This is a dynamic **Jobs Analysis Dashboard** built using **Power BI**, offering
 ### Page 1: Jobs Analysis Dashboard (Main Page)
 
 ### Dashboard Page 1
-![Dashboard Page 1](/images/Power%20BI%20DB%201.PNG)
+![Dashboard Page 1](/images/Image%2001.PNG)
 
 
 
@@ -48,7 +48,7 @@ A high-level overview of job market data including:
 
 
 ### Dashboard Page 2
-![Dashboard Pages 2](/images/Power%20BI%20db%202.PNG)
+![Dashboard Pages 2](/images/Image%2002.PNG)
 
 Detailed view focused on the **Job Title Drill Through**:
 - It shows every Job in detail way giving median yearly salary and median hourly salary of the job title
@@ -100,7 +100,7 @@ By combining strong data modeling and visualization techniques, this project dem
 
 This interactive Power BI dashboard presents a comprehensive analysis of job market data, focusing on job demand, required skills, and salary trends across different roles in the data and tech industries.
 
-![Job Dashboard](/images/POwer%20BI%20JObs%202.PNG)
+![Job Dashboard](/images/Image%2003.PNG)
 
 ---
 
